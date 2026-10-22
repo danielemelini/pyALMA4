@@ -649,6 +649,7 @@ def love_numbers_spectrum(n,s,iload,model,xi=1e-4,n0=20,numint=None,det=False,mu
     # ----- Unpack the model parameters
 
     r, rho, mu, lam, eta, rheol, rpar, G, grav, mass, comp = model
+    rheol=list(rheol) # create a local copy (thanks to Clément Cambours for the fix)
     nla   = len(r)
 
     # ----- If the numint flag is not set, use the default
